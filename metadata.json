@@ -1,0 +1,8 @@
+{
+  "name": "ProAccountant IPT Portfolio",
+  "description": "A modern, professional portfolio for an Accountant and Income Tax Practitioner (IPT) featuring service listings, skills expertise, and an AI-powered tax consultation preview.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
